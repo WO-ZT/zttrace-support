@@ -105,3 +105,10 @@ details p { margin-top: 9px; }
   .contact { flex-wrap: wrap; }
   .support-intro { padding-top: 30px; }
 }
+
+.policy { padding-bottom: 55px; }
+.policy section { margin-top: 28px; }
+.policy section h2 { font-size: clamp(1.25rem, 2vw, 1.55rem); }
+.policy section p, .policy section ul { margin-top: 10px; }
+.policy ul { padding-left: 1.4em; color: var(--muted); }
+.policy li + li { margin-top: 8px; }
